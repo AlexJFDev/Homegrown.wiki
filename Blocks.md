@@ -1,3 +1,4 @@
+# Posts
 Posts are a type of block added by Homegrown. Posts are crafted from 3 wood blocks, all of the same type, and put in a horizontal row. Currently, there are 40 different types of posts in Homegrown. One for each wood type and variant.
 
 Posts provide the support that crops such as tomatoes need to grow.
