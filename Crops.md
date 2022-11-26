@@ -1,7 +1,7 @@
 # Burning Bush
 Burning Bush is a crop added in Homegrown version 0.1.5-beta. It can be found growing deep underground next to lava pools. The bush is a distant relative to the grass found all over the surface that has adapted to life in the caves. These adaptations allow it to go "dormant" and survive without light or water for indefinite periods. However, the plant cannot survive in sunlight and will die if exposed.
 Because the plant is delicate, Burning Bush must be harvested with a hoe or shears yielding clippings that can be replanted. Sometimes you may also get a few of the plant's buds, which contain trace amounts of Redstone.
-![Burning Bush](https://imgur.com/a/idzVt8B)
+![Burning Bush](https://imgur.com/a/idzVt8B.png)
 > Burning Bushes growing wild in a cave.
 ***
 # Cantaloupe
@@ -19,7 +19,7 @@ Corn seeds can be found by breaking grass and dead bushes in the Badlands biome.
 ***
 # Rice
 Rice is a crop added in Homegrown version 0.1.5-beta. It can be found in the wild growing in lakes and rivers. Rice is planted submerged in water, and the top of the plant grows out of the water.
-![rice](https://imgur.com/a/dfXlQdi)
+![rice](https://imgur.com/a/dfXlQdi.png)
 > A patch of wild rice growing in a river next to the jungle.
 ***
 # Tomato
