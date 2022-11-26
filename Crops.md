@@ -14,11 +14,17 @@ Tomato seeds can be found by breaking grass in mountainous environments. This is
 # Corn
 Corn is a crop featured in Homegrown. The crop grows to be two blocks tall but doesn't require posts to grow on. 
 When planted, corn needs a block of air above it that it can grow into. Once the top half of the plant appears if it is broken then the bottom half will break as well.
-Corn is harvested by breaking the plant this will yield 1, or sometimes 2, cobs. If corn is broken before it is fully grown nothing will be dropped.
 Corn seeds can be found by breaking grass and dead bushes in the Badlands biome. This is because Teosinte, the plant that Corn was domesticated from, is native to the region.
 ![corn](https://i.imgur.com/HsbQote.png)
 > A field of fully grown corn.
 ***
 # Burning Bush
+Burning Bush is a crop added in Homegrown version 0.1.5-beta. It can be found growing deep underground next to lava pools. The bush is a distant relative to the grass found all over the surface that has adapted to life in the caves. These adapatations allow it to go "dormant" and survive without light or water for indefinate periods. However, the plant cannot survive in sunlight and will die if exposed. Finally, its delicate glowing buds, have trace amounts of redstone in them. If you can harvest them you can extract the Redstone for yourself.
+![Burning Bush](https://imgur.com/a/idzVt8B)
+> Burning Bushes growing wild in a cave.
 ***
 # Rice
+Rice is a crop added in Homegrown version 0.1.5-beta. It can be found in the wild growing in lakes and rivers. Rice is planted submerged in water and then the top of the plant grows up out of the water.
+![rice](https://imgur.com/a/dfXlQdi)
+> A patch of wild rice growing in a river next to jungle.
+***
