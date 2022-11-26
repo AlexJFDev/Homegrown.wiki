@@ -19,3 +19,6 @@ Corn seeds can be found by breaking grass and dead bushes in the Badlands biome.
 ![corn](https://i.imgur.com/HsbQote.png)
 > A field of fully grown corn.
 ***
+# Burning Bush
+***
+# Rice
