@@ -1,6 +1,6 @@
 # Burning Bush
-Burning Bush is a crop added in Homegrown version 0.1.5-beta. It can be found growing deep underground next to lava pools. The bush is a distant relative to the grass found all over the surface that has adapted to life in the caves. These adaptations allow it to go "dormant" and survive without light or water for indefinite periods. However, the plant cannot survive in sunlight and will die if exposed.
-Because the plant is delicate, Burning Bush must be harvested with a hoe or shears yielding clippings that can be replanted. Sometimes you may also get a few of the plant's buds, which contain trace amounts of Redstone.
+Burning Bush is a crop added in Homegrown version 0.1.5-beta. It can be found growing deep underground near lava pools. The bush is a distant relative to the grass found all over the surface but has adapted to life in the caves. These adaptations allow it to go "dormant" and survive without light or water for indefinite periods. However, the plant cannot survive in sunlight and will die if exposed.
+Because the plant is delicate, the Burning Bush must be harvested with a hoe or shears yielding clippings that can be replanted. Sometimes you may also get a few of the plant's buds, which contain trace quantities of Redstone.
 ![Burning Bush](https://i.imgur.com/VlgeLAe.png)
 > Burning Bushes growing wild in a cave.
 ***
